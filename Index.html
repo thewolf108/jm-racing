@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JM RACING | José Miguel</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111;
+    border-bottom: 2px solid #e10600;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.logo span {
+    color: #e10600;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 12px;
+    font-size: 12px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px 25px;
+    background:
+    linear-gradient(120deg, #000000, #251010);
+    border-bottom: 1px solid #333;
+}
+
+.tag {
+    color: #e10600;
+    letter-spacing: 4px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 10vw, 65px);
+    margin: 22px 0;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.hero h1 span {
+    color: #e10600;
+}
+
+.hero p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.btn {
+    background: #e10600;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 15px 25px;
+    margin-top: 25px;
+    width: fit-content;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section {
+    padding: 55px 25px;
+}
+
+.section-title {
+    font-size: 26px;
+    margin-bottom: 25px;
+    border-left: 5px solid #e10600;
+    padding-left: 12px;
+    font-style: italic;
+}
+
+.card {
+    background: #171717;
+    border: 1px solid #333;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: #e10600;
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: #e10600;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.number {
+    color: #e10600;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.quote {
+    background: #e10600;
+    padding: 35px 25px;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #111;
+    color: #777;
+    font-size: 12px;
+}
+
+footer span {
+    color: #e10600;
+}
+
+@media(max-width: 420px) {
+    .menu a {
+        margin-left: 5px;
+        font-size: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JM<span> RACING</span></div>
+    <nav class="menu">
+        <a href="#inicio">INICIO</a>
+        <a href="#sobre">PERFIL</a>
+        <a href="#intereses">INTERESES</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero" id="inicio">
+    <div class="tag">PERSONAL PROFILE / 2026</div>
+
+    <h1>
+        JOSÉ MIGUEL<br>
+        <span>GONZÁLEZ</span>
+    </h1>
+
+    <p>
+        VELOCIDAD. TECNOLOGÍA. INGENIO.<br>
+        Siempre buscando superar mis límites.
+    </p>
+
+    <a href="#sobre" class="btn">
+        DESCUBRIR MI HISTORIA →
+    </a>
+</div>
+
+<section id="sobre">
+    <h2 class="section-title">SOBRE MÍ</h2>
+
+    <div class="card">
+        <h3>José Miguel González Rodríguez</h3>
+        <p>
+            Apasionado por la tecnología, la mecánica,
+            la electricidad y el mundo del automovilismo.
+            Me gusta aprender, resolver problemas y
+            desarrollar nuevas habilidades.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="number">01</div>
+        <h3>MENTALIDAD</h3>
+        <p>
+            Aprender constantemente y encontrar
+            soluciones a cada desafío.
+        </p>
+    </div>
+</section>
+
+<section id="intereses">
+    <h2 class="section-title">MI UNIVERSO</h2>
+
+    <div class="card">
+        <h3>🏎️ FÓRMULA 1</h3>
+        <p>
+            Estrategia, velocidad, aerodinámica,
+            tecnología y pasión por las carreras.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>⚙️ MANTENIMIENTO INDUSTRIAL</h3>
+        <p>
+            Equipos industriales, mantenimiento
+            preventivo, diagnóstico y soluciones técnicas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>⚡ ELECTRICIDAD</h3>
+        <p>
+            Circuitos, voltaje, amperaje, potencia
+            y sistemas eléctricos.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>💻 PROGRAMACIÓN</h3>
+        <p>
+            Desarrollo web, HTML, CSS y JavaScript.
+            Construyendo nuevas habilidades digitales.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🎮 ENTRETENIMIENTO</h3>
+        <p>
+            Tecnología, videojuegos y universos
+            de ciencia ficción.
+        </p>
+    </div>
+</section>
+
+<div class="quote">
+    "NO SE TRATA DE SER EL MÁS RÁPIDO,
+    SINO DE NUNCA DEJAR DE MEJORAR."
+</div>
+
+<section>
+    <h2 class="section-title">MI OBJETIVO</h2>
+    <div class="card">
+        <h3>THE NEXT LEVEL</h3>
+        <p>
+            Seguir aprendiendo, desarrollar proyectos,
+            adquirir conocimientos y convertir
+            las ideas en resultados.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 <span>JM RACING</span></p>
+    <p>PERSONAL WEBSITE | BUILT WITH HTML, CSS & JS</p>
+</footer>
+
+<script>
+console.log("JM RACING iniciado correctamente");
+
+document.querySelectorAll('.menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        console.log("Navegando por JM RACING");
+    });
+});
+</script>
+
+</body>
+</html>
